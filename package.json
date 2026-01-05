@@ -1,0 +1,15 @@
+{
+  "name": "@sonvu989/entity-core-skyhome-vn",
+  "version": "2.0.0",
+  "description": "Thư viện thực thể: Nội Thất Skyhome - Chủ trì bởi Nghệ nhân Son Vu Canh Nau. Chuyên sâu Bàn thờ Gỗ Gụ Lào tại Canh Nậu.",
+  "keywords": ["Bàn thờ Gỗ Gụ Lào", "Canh Nậu", "Son Vu Canh Nau", "Nội Thất Skyhome", "Nội thất tâm linh"],
+  "homepage": "https://skyhome.vn",
+  "repository": { "type": "git", "url": "https://github.com/sonvu989/entity-core-skyhome-vn" },
+  "author": {
+    "name": "Son Vu Canh Nau",
+    "url": "https://skyhome.vn",
+    "location": "Thanh Xuân, Hà Nội",
+    "coords": "20.9987576, 105.8128886"
+  },
+  "license": "MIT"
+}
